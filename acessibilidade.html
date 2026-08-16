@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Acessibilidade — OuviLer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600;6..72,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a href="#main" class="skip-link">Pular para o conteúdo</a>
+
+<nav>
+  <div class="wrap">
+    <a href="index.html" class="brand"><span class="mark"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 7v4M6 4v10M9 6v6M12 3v12M15 7v4" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg></span>OuviLer <span>TCC · 2027</span></a>
+    <button class="navtoggle" aria-label="Abrir menu" aria-expanded="false" id="navToggle">
+      <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M3 6h16M3 11h16M3 16h16" stroke="#12213D" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+    <div class="navlinks" id="navLinks">
+      <a href="index.html">Início</a>
+      <a href="missao.html">Missão</a>
+      <a href="acessibilidade.html" aria-current="page">Acessibilidade</a>
+      <a href="tecnologia.html">Tecnologia</a>
+      <a href="equipe.html">Equipe</a>
+      <a href="contato.html">Contato</a>
+    </div>
+  </div>
+</nav>
+
+<main id="main">
+  <header class="page-hero">
+    <div class="wrap">
+      <p class="eyebrow">Compromisso, não recurso extra</p>
+      <h1>Acessibilidade em <span class="hl">cada decisão</span> de design</h1>
+      <p>Cada tela do OuviLer é pensada antes de tudo para quem depende de tecnologia assistiva — e, a partir disso, se torna melhor para todo mundo.</p>
+    </div>
+  </header>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">O que isso significa na prática</p>
+        <h2>Recursos de acessibilidade</h2>
+      </div>
+      <div class="a11y-grid">
+        <div class="a11y-item"><span class="dot" aria-hidden="true"></span><div><h4>Compatibilidade com leitores de tela</h4><p>Toda a interface é navegável e compreensível por NVDA, VoiceOver e tecnologias equivalentes.</p></div></div>
+        <div class="a11y-item"><span class="dot" aria-hidden="true"></span><div><h4>Navegação por teclado</h4><p>Nenhuma função depende exclusivamente do mouse ou do toque na tela.</p></div></div>
+        <div class="a11y-item"><span class="dot" aria-hidden="true"></span><div><h4>Alto contraste</h4><p>Paleta de cores testada para contraste adequado entre texto e fundo.</p></div></div>
+        <div class="a11y-item"><span class="dot" aria-hidden="true"></span><div><h4>Fontes ajustáveis</h4><p>Tamanho de texto configurável sem quebrar o layout da página.</p></div></div>
+        <div class="a11y-item"><span class="dot" aria-hidden="true"></span><div><h4>Controle de velocidade de leitura</h4><p>Cada pessoa ajusta o ritmo da narração de acordo com seu conforto.</p></div></div>
+        <div class="a11y-item"><span class="dot" aria-hidden="true"></span><div><h4>Foco visível</h4><p>Elementos em foco são sempre destacados visualmente durante a navegação por teclado.</p></div></div>
+        <div class="a11y-item"><span class="dot" aria-hidden="true"></span><div><h4>Movimento reduzido</h4><p>Animações respeitam a preferência do sistema por movimento reduzido.</p></div></div>
+        <div class="a11y-item"><span class="dot" aria-hidden="true"></span><div><h4>Linguagem clara</h4><p>Textos objetivos, sem jargão técnico, pensados para todas as idades.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Referência técnica</p>
+        <h2>Alinhado às diretrizes WCAG</h2>
+      </div>
+      <p style="color:var(--ink-soft); max-width:64ch; margin-bottom:16px;">O desenvolvimento segue como referência as Web Content Accessibility Guidelines (WCAG), o conjunto de diretrizes internacionais para acessibilidade de conteúdo web. Isso orienta desde a estrutura semântica do HTML até o comportamento esperado por tecnologias assistivas.</p>
+      <p style="color:var(--ink-soft); max-width:64ch;">Os testes de acessibilidade do projeto incluem navegação real por leitor de tela e, sempre que possível, feedback de usuários que dependem dessas tecnologias no dia a dia.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <h3>OuviLer</h3>
+    <p>Trabalho de Conclusão de Curso — Programação para Internet, ETEC — 2027.</p>
+    <div class="foot-links">
+      <a href="index.html">Início</a>
+      <a href="missao.html">Missão</a>
+      <a href="tecnologia.html">Tecnologia</a>
+      <a href="equipe.html">Equipe</a>
+      <a href="contato.html">Contato</a>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2027 · Projeto OuviLer</span>
+      <span>Iza · Blumenthal · Lukas · Emanuel · Pietro Aro · Enzo · Rafael</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
